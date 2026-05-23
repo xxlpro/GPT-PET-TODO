@@ -3,7 +3,7 @@
 venv/
 myvenv/
 
-.py[cod]
+*.py[cod]
 __pycache__
 
 .pytest_cache/
