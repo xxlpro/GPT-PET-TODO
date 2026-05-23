@@ -1,0 +1,17 @@
+.env
+.venv/
+venv/
+myvenv/
+
+.py[cod]
+__pycache__
+
+.pytest_cache/
+
+.vscode/
+.idea/
+
+.DS_Store
+Thumbs.db
+
+
